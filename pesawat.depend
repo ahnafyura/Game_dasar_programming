@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1764829489 source:d:\programming\00001 coba praktek\praktek_coding2\pesawat\main.cpp
+	<windows.h>
+	<winuser.h>
+	<graphics.h>
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<math.h>
+	<vector>
+	<algorithm>
+	<string>
+	"SpriteLoader.h"
+
+1762494769 d:\programming\00001 coba praktek\praktek_coding2\pesawat\spriteloader.h
+	<vector>
+	<string>
+	<fstream>
+	<stdexcept>
+	<graphics.h>
+	<cstdlib>
+	<iostream>
+
